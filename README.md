@@ -16,7 +16,7 @@ Este repositório reúne exercícios, estudos e projetos desenvolvidos durante o
 Entre os projetos está uma análise de acidentes rodoviários da **Polícia Rodoviária Federal (PRF)**, baseada em dados abertos de 2025. O trabalho inclui preparação e auditoria de bases, consultas SQL com DuckDB, análises exploratórias e um dashboard interativo.
 
 <p align="center">
-  <img src="img/logo.png" alt="Logo do FAP" width="200"/>
+  <img src="img/logo.png" alt="Logo do FAP" width="450"/>
 </p>
 
 ## 🗂️ Conteúdo
@@ -30,13 +30,4 @@ Entre os projetos está uma análise de acidentes rodoviários da **Polícia Rod
 - pandas e Plotly Dash
 - SQL e DuckDB
 
-## 🚀 Executar o dashboard da PRF
 
-Na pasta `Projeto_PRF`, instale as dependências e inicie a aplicação:
-
-```bash
-python -m pip install -r dashboard/requirements.txt
-python dashboard/app.py
-```
-
-Em seguida, acesse <http://localhost:8050>.
